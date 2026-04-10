@@ -1,0 +1,7 @@
+venv/
+.env
+faiss.index
+faiss.index.meta.json
+faiss_store/
+__pycache__/
+*.pyc
